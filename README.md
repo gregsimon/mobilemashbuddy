@@ -9,43 +9,44 @@ The board interfaces directly with the servo motors of the MobileMash harness wh
 ## Features
 
 - **Microcontroller:** Support for the ultra-compact Seeed Studio XIAO ESP32-S3.
-- **Servo Control:** Up to 3x servo PWM channels (compatible with SG90 micro servos).
+- **Servo Control:** 3x servo PWM channels (compatible with SG90 micro servos):
+  - **PWR** (Power button servo)
+  - **VOL+** (Volume-up button servo)
+  - **VOL-** (Volume-down button servo)
 - **Interactive Controls:**
   - 1x Rotary Encoder (with integrated click switch) for menu navigation.
-  - 2x Tactile Push Buttons for general-purpose input / triggers.
-- **Display Support:** Header for a standard 4-pin I2C OLED display (SSD1306 128x64).
-- **Power System:** Dual power capability (USB-C power via the XIAO board, and external center-positive DC connector to supply high-current power to the servos).
+  - 1x General-purpose tactile push button (BTN1) for triggers / actions.
+- **Display Support:** Header for a standard 4-pin I2C OLED display (SSD1306 128x64 or 128x32).
+- **Power System:** Power via USB-C (for the XIAO and display) and external center-positive DC jack to supply dedicated power to the servo channels.
 
 ---
 
 ## Hardware Reference & Pinout
 
-Below is the pin assignment table for the Seeed Studio XIAO ESP32-S3 on this board:
+Below is the actual pin assignment table for the Seeed Studio XIAO ESP32-S3 as routed in the KiCad schematic:
 
-| XIAO Pin Label | ESP32-S3 GPIO | Component | Function / Role |
+| XIAO Pin Label | ESP32-S3 GPIO | Component / Label | Function / Role |
 | :--- | :--- | :--- | :--- |
-| **D0** | GPIO 1 | Servo 1 | PWM Control Signal |
-| **D1** | GPIO 2 | Servo 2 | PWM Control Signal |
-| **D2** | GPIO 3 | Servo 3 | PWM Control Signal |
-| **D3** | GPIO 4 | Rotary Encoder - CLK (A) | Interrupt Input (INPUT_PULLUP) |
-| **D4** | GPIO 5 | Rotary Encoder - DT (B) | Interrupt Input (INPUT_PULLUP) |
-| **D5** | GPIO 6 | Rotary Encoder - SW (Click) | Digital Input (INPUT_PULLUP) |
-| **D6** | GPIO 43 | Unused / Spare | Available for future expansion |
-| **D7** | GPIO 44 | Push Button 1 | Digital Input (INPUT_PULLUP) |
-| **D8** | GPIO 21 | Push Button 2 | Digital Input (INPUT_PULLUP) |
-| **D9** | GPIO 7 | OLED Display - SDA | Default Hardware I2C Data |
-| **D10** | GPIO 8 | OLED Display - SCL | Default Hardware I2C Clock |
+| **D0** | GPIO 1 | — | Unused / No Connect (NC) |
+| **D1** | GPIO 2 | — | Unused / No Connect (NC) |
+| **D2** | GPIO 3 | OLED Display - SDA | I2C Data |
+| **D3** | GPIO 4 | OLED Display - SCL | I2C Clock |
+| **D4** | GPIO 5 | Rotary Encoder - DT (B) | Input (ENC_B) |
+| **D5** | GPIO 6 | Rotary Encoder - SW (Click) | Digital Input (ENC_SW) |
+| **D6** | GPIO 43 | Push Button 1 | Digital Input (BTN1) |
+| **D7** | GPIO 44 | Rotary Encoder - CLK (A) | Input (ENC_A) |
+| **D8** | GPIO 21 | Servo 3 (VOL-) | PWM Control Signal (SERVO3) |
+| **D9** | GPIO 7 | Servo 2 (VOL+) | PWM Control Signal (SERVO2) |
+| **D10** | GPIO 8 | Servo 1 (PWR) | PWM Control Signal (SERVO1) |
 | **3V3** | — | OLED Display - VCC | 3.3V Power Output for the Display |
-| **GND** | — | Common Ground | Connected to OLED GND, buttons, and servo power GND |
+| **GND** | — | Common Ground | Connected to OLED GND, button, encoder, and servo power GND |
 
-*Note: For detailed hardware routing, check [BOARD_CONNECTIONS.md](BOARD_CONNECTIONS.md).*
 
 ---
 
 ## Repository Structure
 
 - `mobilemashbuddy.kicad_pro` / `mobilemashbuddy.kicad_sch` / `mobilemashbuddy.kicad_pcb`: The core KiCad project, schematic, and board layout files.
-- `BOARD_CONNECTIONS.md`: Pin mapping documentation.
 - `lib/`: KiCad footprint and symbol libraries, including:
   - Custom symbols/footprints for the Seeed Studio XIAO ESP32-S3.
   - Footprints for the SSD1306 OLED module and vertical Alps EC11E rotary encoder.
