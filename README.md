@@ -2,7 +2,7 @@
 
 MobileMash Buddy is a custom companion PCB designed for the [MobileMash](https://github.com/redpig/mobilemash) physical button-mashing harness. It provides a compact, dedicated controller platform based on the **Seeed Studio XIAO ESP32-S3** microcontroller.
 
-The board interfaces directly with the servo motors of the MobileMash harness while adding physical control inputs (rotary encoder and push buttons) and visual status feedback via an I2C OLED display.
+The board interfaces directly with the servo motors of the MobileMash harness while adding local physical control inputs for activation of functions and tuning without an attached computer (rotary encoder and push buttons).
 
 ---
 
