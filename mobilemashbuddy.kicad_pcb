@@ -823,7 +823,7 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -4333,7 +4333,7 @@
 		(layer "Edge.Cuts")
 		(uuid "515ac9f3-4bd5-4cf6-8f5b-066872e60f90")
 	)
-	(gr_text "XIAO ESP32\nModule"
+	(gr_text "XIAO ESP32\nModule\nSeeed"
 		(at 127 89.1 0)
 		(layer "F.SilkS")
 		(uuid "d4d94f32-99a1-4dd5-8b07-878dadd30c35")
@@ -4345,8 +4345,8 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "SSD1306 128x64\ndisplay"
-		(at 129.8 116 0)
+	(gr_text "SSD1306 128x64\ndisplay\n\nPay attenion to pinout"
+		(at 129.8 117.5 0)
 		(layer "F.SilkS")
 		(uuid "772b730d-e27f-470e-85e9-1a6e63e32b86")
 		(effects
@@ -4406,7 +4406,7 @@
 		)
 	)
 	(gr_text "VOL+"
-		(at 151.2 96.2 0)
+		(at 151.5 96.2 0)
 		(layer "F.SilkS")
 		(uuid "610ec674-2710-4c7f-9899-250b01c78aea")
 		(effects
@@ -4418,7 +4418,7 @@
 		)
 	)
 	(gr_text "VOL-"
-		(at 151.4 102.7 0)
+		(at 151.53 102.63 0)
 		(layer "F.SilkS")
 		(uuid "a4da3201-2d9b-49fe-accd-21c51d175c77")
 		(effects
@@ -4441,7 +4441,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "mobilemashbuddy v1"
+	(gr_text "mobilemashbuddy v2"
 		(at 111.9 121.1 90)
 		(layer "F.SilkS")
 		(uuid "aaa508b4-31fd-43c3-a4bf-5726d6030a8a")
@@ -4497,6 +4497,42 @@
 			(font
 				(size 1 1)
 				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CTL"
+		(at 153 91 90)
+		(layer "F.SilkS")
+		(uuid "2c6374c8-52d8-47e8-82e1-bd9c894d5014")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "5VDC"
+		(at 156 91 90)
+		(layer "F.SilkS")
+		(uuid "c36408a4-a605-4fd0-8450-e5247fae47f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 158.5 91 90)
+		(layer "F.SilkS")
+		(uuid "03958341-e333-42dd-ba1b-af3762a61e4b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.125)
 			)
 			(justify left bottom)
 		)
@@ -4592,7 +4628,7 @@
 	(segment
 		(start 138.8 98.3)
 		(end 141.9 95.2)
-		(width 0.2)
+		(width 0.8)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "3c6bb355-1fb7-4b54-ba2f-ddd2cb3d2362")
@@ -4846,12 +4882,28 @@
 		(uuid "1344e63c-0aa8-4a41-973e-d57ca6104add")
 	)
 	(segment
-		(start 142 86.55)
+		(start 143.5 85.05)
 		(end 144.65 83.9)
-		(width 0.2)
+		(width 0.85)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "7526a466-9e0d-4d19-869b-c483e79f562e")
+		(uuid "198220d9-a4d8-4b10-922d-991caa632801")
+	)
+	(segment
+		(start 142 88.5)
+		(end 143.5 87)
+		(width 0.85)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "32a15420-fb82-4698-8456-bbc6d7c84aa1")
+	)
+	(segment
+		(start 143.5 87)
+		(end 143.5 85.05)
+		(width 0.85)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "70607069-6b15-4914-b350-a39bbf96c9bb")
 	)
 	(segment
 		(start 152.4 108.5)
@@ -4860,14 +4912,6 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "7874410e-3977-43f2-87b0-6b710ff653e2")
-	)
-	(segment
-		(start 142 95.2)
-		(end 142 86.55)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "7cab8b78-6371-4c0e-b235-1a724486554f")
 	)
 	(segment
 		(start 157.94 105.66)
@@ -4892,6 +4936,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "f9443d52-a2fa-45fa-94ce-cc20cde6c944")
+	)
+	(segment
+		(start 142 95.2)
+		(end 142 88.5)
+		(width 0.85)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "fa1e93ac-9baa-4c33-afee-6783c7b60a15")
 	)
 	(segment
 		(start 136.8 92.5)
