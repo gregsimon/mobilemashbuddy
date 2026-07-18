@@ -2601,15 +2601,15 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "TODO : power regulation is really needed"
+	(text "TODO : Probably want a regulator here"
 		(exclude_from_sim no)
-		(at 202.184 179.07 0)
+		(at 200.152 179.324 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "25a04940-b40b-40c5-a9c8-f83472de92b5")
+		(uuid "9d8d43a6-03c0-4dd7-b9a6-32c8957a0f2c")
 	)
 	(no_connect
 		(at 209.55 135.89)
@@ -2843,6 +2843,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 175.26) (xy 193.04 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f5a0931-6872-496a-b65d-5a4cd63715b1")
+	)
+	(wire
+		(pts
 			(xy 148.59 208.28) (xy 148.59 212.09)
 		)
 		(stroke
@@ -3070,16 +3080,6 @@
 			(type default)
 		)
 		(uuid "e66c5436-0445-48d8-a9e0-c5f444abad1f")
-	)
-	(wire
-		(pts
-			(xy 184.15 175.26) (xy 193.04 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed51f395-73de-42a9-8b10-f4cc90e7c5d7")
 	)
 	(wire
 		(pts
@@ -3574,7 +3574,7 @@
 				)
 			)
 		)
-		(property "Value" "XIAO ESP32-S3"
+		(property "Value" "XIAO ESP32-C6"
 			(at 199.644 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6256,7 +6256,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal"
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
 			(at 154.94 177.546 0)
 			(hide yes)
 			(show_name no)
